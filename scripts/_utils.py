@@ -305,7 +305,7 @@ def resolve_layout(cfg: Dict[str, Any] | None = None) -> LayoutSpec:
 def sync_html_resolution(layout: LayoutSpec) -> List[str]:
     """
     index.html, scene-summon.html, scene-result.html の静的属性
-    (data-resolution, viewport, data-width, data-height, data-fps) を解決済み LayoutSpec (Lite 720p/24fps) に一括同期する。
+    (data-resolution, viewport, data-width, data-height, data-fps) を解決済み LayoutSpec (Lite 540p/24fps) に一括同期する。
     変更があったファイル名のリストを返す（差分がない場合はディスク書き込みを行わない）。
     """
     updated: List[str] = []
