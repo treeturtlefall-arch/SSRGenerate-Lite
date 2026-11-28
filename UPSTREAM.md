@@ -43,3 +43,4 @@ Muse エージェントの仮想環境（4 vCPU / RAM 7.7 GiB / GPU なし Softw
 | 日付 | 本家コミット | 内容 |
 |:---|:---|:---|
 | 2026-11-22 | `0df40be` | 初期構築（Phase 5 横モード＋フォント省エネ化＋並列高速化＋属性フォールバック修正までを取り込み） |
+| 2026-11-29 | `51647f5` (PR #1) | `render_optics.py` / `render_typography.py` の責務別分割（`_optics_masks.py`, `_optics_fx.py`, `_typo_classic.py`, `_typo_vignette.py`）と pytest / CI を同期 |
