@@ -90,8 +90,12 @@
 ### `scripts/`（決定論的アセット生成 ＆ QA スクリプト）
 - `scripts/_utils.py` — `card-config.js` 読み込み、シード解決、色変換、Porter-Duff Over 合成、微細シボ、金属レリーフ陰影、カード寸法定数
 - `scripts/_optics_core.py` — H&D 分光スペクトル、FFT 異方性 PSF ぼかし、EDT 距離変換、FBM ノイズ、6段階物理光学発光パイプライン
+- `scripts/_optics_masks.py` — 魔法陣・天蓋ゲート・多面体オーブ・星/スパークル・リザルトリング等の幾何マスク生成
+- `scripts/_optics_fx.py` — ゴッドレイ・光柱・衝撃波・カットイン光条・玉ボケ・流星/光撃・結晶破片エフェクト生成
 - `scripts/_font_slots.py` — `assets/fonts_custom/` 優先解決・TTF `cmap` パーサー・書体別視覚サイズ正規化係数一元管理
+- `scripts/_typo_classic.py` — クラシック手書きキネマティクス・箔/和紙シボ物理表現・レアリティ紋章/属性プレート生成
 - `scripts/_typo_modern.py` — 4軸直交スキーマ (`font × style × palette × layout`) ＆ 2x/3x SSAA・EDT 縁取りモダンタイポ生成エンジン
+- `scripts/_typo_vignette.py` — 入力写真輝度サンプリングによる適応ビネット算出＆ソーススナップショット生成
 - `scripts/_audio_dsp.py` — 現代ソシャゲ音像シンセ、`fftconvolve` ホール残響、BS.1770-4 LUFS / TruePeak 計測、ソフトリミッター
 - `scripts/_audio_slots.py` — `assets/se_custom/`（11 スロット＋`slots.json`）の WAV デコード・44.1kHz ステレオ変換・フォールバック管理
 - `scripts/build_all.py` — 下位 4 スクリプトを並列実行する一括ビルダー（`npm run build:assets`）

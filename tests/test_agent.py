@@ -25,11 +25,12 @@ def test_validate_and_normalize_request_example():
     example_path = root / "agent" / "examples" / "sheet_cute_portrait.json"
     raw = json.loads(example_path.read_text(encoding="utf-8"))
     raw["photo"] = str(root / "assets" / "photo.jpg")
-    res = ssr_agent.validate_and_normalize_request(raw)
-    normalized = res[0] if isinstance(res, tuple) else res
+    normalized, resolved_meta, warnings = ssr_agent.validate_and_normalize_request(raw)
     assert normalized["orientation"] == "portrait"
     assert normalized["title"] == raw["title"]
     assert "seed" in normalized
+    assert isinstance(resolved_meta, dict)
+    assert isinstance(warnings, list)
 
 
 def test_cli_capabilities_json():
